@@ -1,0 +1,50 @@
+﻿.header,
+footer,
+.whatsapp,
+.btn,
+.menu-toggle {
+    display: none !important
+}
+
+body {
+    color: #000;
+    background: #fff
+}
+
+.hero,
+.page-hero,
+.dark,
+.cta {
+    background: #fff;
+    color: #000;
+    min-height: 0
+}
+
+.hero-copy,
+.lead,
+.benefits p {
+    color: #333
+}
+
+.section,
+.page-hero,
+.hero-content {
+    padding: 20px 0
+}
+
+.wrap {
+    width: 100%
+}
+
+a {
+    color: #000
+}
+
+.cards,
+.report {
+    box-shadow: none
+}
+
+.hero:after {
+    display: none
+}

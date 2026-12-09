@@ -1,0 +1,82 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [5 0 R 7 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 1642 >>
+stream
+BT /F1 20 Tf 45 800 Td (DIAGNOSEMYCAR) Tj ET
+BT /F1 14 Tf 45 771 Td (SAMPLE VEHICLE DIAGNOSTIC REPORT) Tj ET
+BT /F1 10 Tf 45 748 Td (DEMONSTRATION ONLY - ANONYMISED) Tj ET
+BT /F1 11 Tf 45 712 Td (Vehicle: Volkswagen Caddy | 2006 | 1.6 petrol) Tj ET
+BT /F1 11 Tf 45 692 Td (Odometer: 323,140 km | Equipment: OBDeleven) Tj ET
+BT /F1 11 Tf 45 672 Td (Vehicle status: Non-operational) Tj ET
+BT /F1 10 Tf 45 635 Td (This sample is not a diagnosis. Codes and reported faults are clues;) Tj ET
+BT /F1 10 Tf 45 616 Td (they do not confirm a component failure. Physical testing is required.) Tj ET
+BT /F1 12 Tf 45 580 Td (STARTING SYSTEM - HIGH PRIORITY) Tj ET
+BT /F1 10 Tf 45 559 Td (Observation: Starter motor spins without cranking the engine.) Tj ET
+BT /F1 10 Tf 45 540 Td (Possible cause: Flywheel or starter engagement fault. Inspect physically.) Tj ET
+BT /F1 12 Tf 45 504 Td (ENGINE MANAGEMENT - HIGH PRIORITY) Tj ET
+BT /F1 10 Tf 45 483 Td (P1156  MAP sensor circuit fault.) Tj ET
+BT /F1 10 Tf 45 464 Td (P0335  Crankshaft position sensor circuit fault.) Tj ET
+BT /F1 10 Tf 45 445 Td (P0340  Camshaft position sensor circuit fault.) Tj ET
+BT /F1 10 Tf 45 426 Td (P1542  Throttle position sensor fault.) Tj ET
+BT /F1 10 Tf 45 407 Td (P1579  Throttle adaptation not completed.) Tj ET
+BT /F1 10 Tf 45 388 Td (Next step: Test circuits and investigate before replacing parts.) Tj ET
+BT /F1 12 Tf 45 352 Td (BRAKING SYSTEM - HIGH PRIORITY) Tj ET
+BT /F1 10 Tf 45 331 Td (Front-left ABS sensor circuit fault; rear-right ABS sensor circuit fault.) Tj ET
+BT /F1 10 Tf 45 312 Td (No diagnostic codes supplied for these findings. Test the circuits.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 1789 >>
+stream
+BT /F1 16 Tf 45 800 Td (DIAGNOSEMYCAR - SAMPLE REPORT) Tj ET
+BT /F1 10 Tf 45 775 Td (DEMONSTRATION ONLY - CONTINUED) Tj ET
+BT /F1 12 Tf 45 739 Td (ELECTRICAL SYSTEM - MEDIUM PRIORITY) Tj ET
+BT /F1 10 Tf 45 718 Td (Intermittent module communication faults; exterior lighting faults.) Tj ET
+BT /F1 10 Tf 45 699 Td (Inspect supply, grounds, wiring, communication and lighting circuits.) Tj ET
+BT /F1 12 Tf 45 663 Td (ADDITIONAL SYSTEMS - MEDIUM PRIORITY) Tj ET
+BT /F1 10 Tf 45 642 Td (Steering angle sensor fault; air conditioning pressure fault;) Tj ET
+BT /F1 10 Tf 45 623 Td (radio antenna circuit fault. Inspect and test relevant systems.) Tj ET
+BT /F1 10 Tf 45 604 Td (No diagnostic codes supplied for these electrical or additional findings.) Tj ET
+BT /F1 12 Tf 45 568 Td (ILLUSTRATIVE REPAIR SEQUENCE) Tj ET
+BT /F1 10 Tf 45 547 Td (1. Secure vehicle; physically inspect starter engagement and flywheel.) Tj ET
+BT /F1 10 Tf 45 528 Td (2. Investigate electrical supplies, grounds and communication.) Tj ET
+BT /F1 10 Tf 45 509 Td (3. Test engine sensor and throttle circuits; investigate adaptation.) Tj ET
+BT /F1 10 Tf 45 490 Td (4. Inspect ABS circuits and steering angle sensor; assess driving safety.) Tj ET
+BT /F1 10 Tf 45 471 Td (5. Investigate lighting, air conditioning pressure and antenna faults.) Tj ET
+BT /F1 10 Tf 45 452 Td (6. After appropriate repairs, recheck systems and document results.) Tj ET
+BT /F1 10 Tf 45 416 Td (Priorities and sequence are illustrative and may change after inspection.) Tj ET
+BT /F1 10 Tf 45 397 Td (Five diagnostic codes are specified; other findings have no code supplied.) Tj ET
+BT /F1 10 Tf 45 378 Td (No component failures are confirmed in this sample.) Tj ET
+BT /F1 10 Tf 45 342 Td (DiagnoseMyCar | 076 3111 936 | papakarea@gmail.com) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000001884 00000 n 
+0000002010 00000 n 
+0000003850 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3976
+%%EOF
