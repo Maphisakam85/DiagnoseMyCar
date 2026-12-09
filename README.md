@@ -27,3 +27,5 @@ Keep the directory structure unchanged. Test the live site's contact links, PDF 
 ## Outstanding placeholders
 
 Operating hours and service area still require confirmation. Service offerings are demonstration content until confirmed. No street address, certifications, company history or customer reviews have been invented.
+
+The automotive photographs are AI-generated illustrative imagery for this demonstration; they do not depict verified company premises or employees. The locally stored JPEGs are in `assets/images/diagnostics/`, `assets/images/services/` and `assets/images/about/`.

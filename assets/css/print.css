@@ -47,4 +47,6 @@ a {
 
 .hero:after {
     display: none
-}
+}.dashboard-sidebar,.dashboard-overview,.priority-counters,.dashboard-note,.booking-summary{display:none!important}.dashboard-shell{display:block}.service-feature img,.card-photo,.service-photo-row,.editorial-photo{display:none!important}
+body .page-hero{background:#fff!important}
+.report-actions,.report-filters,.filter-status,.cta{display:none!important}.dashboard-shell{display:block}.report-section{padding:0}.report-hero{padding:0 0 12px}.report-notice,.report-disclaimer{background:#fff;border:1px solid #888;color:#000}.fault-group,.fault{break-inside:avoid}.fault-group[hidden],.fault[hidden]{display:block!important}.fault{padding:5px 0}.fault h3,.fault p{font-size:9pt}.priority{background:white;color:black;border:1px solid #aaa}.report-title{margin:20px 0 10px}
